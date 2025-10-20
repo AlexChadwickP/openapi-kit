@@ -1,0 +1,16 @@
+{
+  "name": "example-basic",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx test.ts"
+  },
+  "dependencies": {
+    "@openapi-kit/core": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}

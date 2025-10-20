@@ -1,0 +1,18 @@
+{
+  "name": "example-vite",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@openapi-kit/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@openapi-kit/vite-plugin": "workspace:*",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.0"
+  }
+}

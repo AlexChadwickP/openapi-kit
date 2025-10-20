@@ -1,0 +1,40 @@
+{
+  "name": "@openapi-kit/core",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.0.4"
+  },
+  "keywords": [
+    "openapi",
+    "api-client",
+    "typescript",
+    "rest",
+    "fetch"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/openapi-kit.git",
+    "directory": "packages/core"
+  },
+  "license": "MIT"
+}
